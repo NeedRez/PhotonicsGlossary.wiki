@@ -1,0 +1,4 @@
+SLVS, SLVS-EC - [https://www.sony-semicon.co.jp/e/products/IS/industry/SLVS_EC_technology.html](Image sensor interface for Sony)
+V4L2 – Video4Linux 2nd version, collection of device drivers and an API for supporting realtime video.
+AGX Xavier – Jetson 8x Carmel @ 2.26GHz, Volta 512 Cores @ 1377MHz, 16GB LPDDR4X (137 GB/sec), 32GB eMMC, 100mm x 87mm
+AGX Orin – Jetson (‘22Q1) 12x Cortex-A78AE @ 2.0GHz, Ampere 2048 Cores @ 1GHz, 32GB LPDDR5 (204 GB/sec), 100mm x 87mm

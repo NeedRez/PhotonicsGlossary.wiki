@@ -1,3 +1,7 @@
+CSI :
+
+MIPI :
+
 SLVS, SLVS-EC : [Image sensor interface for Sony](https://www.sony-semicon.co.jp/e/products/IS/industry/SLVS_EC_technology.html)
 
 V4L2 : Video4Linux 2nd version, collection of device drivers and an API for supporting realtime video.

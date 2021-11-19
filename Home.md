@@ -1,6 +1,12 @@
-CSI :
+CSI+2 : Camera Serial Interface 2
 
-MIPI :
+DSI : Display Serial Interface
+
+FPD-LINK III : Flat panel display link III
+
+GMSL : Gigabit Multimedia Serial Link
+
+MIPI : Mobile Industry Processor Interface
 
 SLVS, SLVS-EC : [Image sensor interface for Sony](https://www.sony-semicon.co.jp/e/products/IS/industry/SLVS_EC_technology.html)
 

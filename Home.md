@@ -10,9 +10,17 @@ FPD-LINK III : Flat panel display link III
 
 GMSL : Gigabit Multimedia Serial Link
 
-MIPI : Mobile Industry Processor Interface
+HDMI : High-Definition Multimedia Interface (3-pair data, 1-pair clock)
+
+MIPI : [Mobile Industry Processor Interface](https://download.tek.com/document/61W_25772_0_HR.pdf)
+
+NDI : Network Device Interface, royalty-free system introduced by Newtek in 2015
+
+SDI : Serial Digital Interface
 
 SLVS, SLVS-EC : [Image sensor interface for Sony](https://www.sony-semicon.co.jp/e/products/IS/industry/SLVS_EC_technology.html)
+
+SMPTE 2110 :
 
 V4L2 : Video4Linux 2nd version, collection of device drivers and an API for supporting realtime video.
 

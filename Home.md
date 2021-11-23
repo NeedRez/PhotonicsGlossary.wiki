@@ -10,7 +10,7 @@ DSI : Display Serial Interface
 
 Focal Length : Distance from center of lens to light ray convergence.
 
-FPD-LINK III : Flat panel display link III
+FPD-LINK III : Flat panel display link III, 4.16 Gbps per lane
 
 GMSL : Gigabit Multimedia Serial Link
 
@@ -26,6 +26,6 @@ SLVS, SLVS-EC : [Image sensor interface for Sony](https://www.sony-semicon.co.jp
 
 SMPTE 2110 :
 
-V3Link : FPD-LINK alternative
+V3Link : FPD-LINK alternative, 4.16 Gbps  per lane
 
 V4L2 : Video4Linux 2nd version, collection of device drivers and an API for supporting realtime video.

@@ -1,3 +1,7 @@
+AGX Xavier : Jetson 8x Carmel @ 2.26GHz, Volta 512 Cores @ 1377MHz, 16GB LPDDR4X (137 GB/sec), 32GB eMMC, 100mm x 87mm
+
+AGX Orin : Jetson (‘22Q1) 12x Cortex-A78AE @ 2.0GHz, Ampere 2048 Cores @ 1GHz, 32GB LPDDR5 (204 GB/sec), 100mm x 87m
+
 C-mount, CS-mount : lens with flange focal distance of (C) 17.526 millimetres (0.6900 in) & (CS) 12.526 millimetres (0.4931 in)
 
 CSI+2 : Camera Serial Interface 2
@@ -22,10 +26,6 @@ SLVS, SLVS-EC : [Image sensor interface for Sony](https://www.sony-semicon.co.jp
 
 SMPTE 2110 :
 
+V3Link : FPD-LINK alternative
+
 V4L2 : Video4Linux 2nd version, collection of device drivers and an API for supporting realtime video.
-
-AGX Xavier : Jetson 8x Carmel @ 2.26GHz, Volta 512 Cores @ 1377MHz, 16GB LPDDR4X (137 GB/sec), 32GB eMMC, 100mm x 87mm
-
-AGX Orin : Jetson (‘22Q1) 12x Cortex-A78AE @ 2.0GHz, Ampere 2048 Cores @ 1GHz, 32GB LPDDR5 (204 GB/sec), 100mm x 87m
-
-

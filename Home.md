@@ -14,7 +14,7 @@ HDMI : High-Definition Multimedia Interface (3-pair data, 1-pair clock)
 
 MIPI : [Mobile Industry Processor Interface](https://download.tek.com/document/61W_25772_0_HR.pdf)
 
-NDI : Network Device Interface, royalty-free system introduced by Newtek in 2015
+NDI : Network Device Interface, royalty-free system introduced by Newtek in 2015, 4Kp60 video stream requires about 200Mbps, latency of HD Full NDI is less than 100ms, while that of NDI|HX is about 100ms ~ 200ms
 
 SDI : Serial Digital Interface
 

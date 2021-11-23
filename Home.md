@@ -1,6 +1,10 @@
+C-mount, CS-mount : lens with flange focal distance of (C) 17.526 millimetres (0.6900 in) & (CS) 12.526 millimetres (0.4931 in)
+
 CSI+2 : Camera Serial Interface 2
 
 DSI : Display Serial Interface
+
+Focal Length : Distance from center of lens to light ray convergence.
 
 FPD-LINK III : Flat panel display link III
 

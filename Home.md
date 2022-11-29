@@ -35,7 +35,7 @@ Aptina ([OnSemi](https://www.onsemi.com/products/sensors/image-sensors)) (ARxxyy
 
 [OmniVision](https://www.ovt.com/products/#image-sensor) (OGxxyzz, OSxxyzz, OVxxzz) 
 
-Sony
+[Sony](https://www.sony-semicon.com/en/products/is/index.html)
 
 HiMax
 

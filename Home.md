@@ -41,3 +41,5 @@ HiMax
 
 ***
 [Ximea](https://www.ximea.com/)
+
+[Leopard Imaging](https://www.leopardimaging.com/)

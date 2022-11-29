@@ -10,9 +10,9 @@ DSI : Display Serial Interface
 
 Focal Length : Distance from center of lens to light ray convergence.
 
-FPD-LINK III : Flat panel display link III, 4.16 Gbps per lane
+FPD-LINK III : (Serialized MIPI) Flat panel display link III, 4.16 Gbps per lane
 
-GMSL : Gigabit Multimedia Serial Link
+GMSL : (Serialized MIPI) Gigabit Multimedia Serial Link
 
 HDMI : High-Definition Multimedia Interface (3-pair data, 1-pair clock)
 

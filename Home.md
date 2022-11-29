@@ -33,7 +33,7 @@ V4L2 : Video4Linux 2nd version, collection of device drivers and an API for supp
 ***
 Aptina ([OnSemi](https://www.onsemi.com/products/sensors/image-sensors)) (ARxxyy, ASXxxx, MTxyzzz)
 
-[OmniVision](https://www.ovt.com/) (OGxxyzz, OSxxyzz, OVxxzz) 
+[OmniVision](https://www.ovt.com/products/#image-sensor) (OGxxyzz, OSxxyzz, OVxxzz) 
 
 Sony
 

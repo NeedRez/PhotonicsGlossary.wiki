@@ -38,3 +38,6 @@ Aptina ([OnSemi](https://www.onsemi.com/products/sensors/image-sensors)) (ARxxyy
 Sony
 
 HiMax
+
+***
+[Ximea](https://www.ximea.com/)

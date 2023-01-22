@@ -43,3 +43,13 @@ HiMax
 [Ximea](https://www.ximea.com/)
 
 [Leopard Imaging](https://www.leopardimaging.com/)
+
+***
+
+[Computer on Module](https://www.toradex.com/products/computer-on-module)
+
+[DART-6UL:NXP iMX6UL](https://www.variscite.com/product/system-on-module-som/cortex-a7/dart-6ul-freescale-imx-6ul/)
+
+[phyCORE®-i.MX 8M Mini](https://www.phytec.eu/en/produkte/system-on-modules/phycore-imx-8m-mini/nano/?lang=en/#downloads/)
+
+[4IoT Snapdragon 410E](https://www.geniatech.com/download/developer-board-4-iot/)
